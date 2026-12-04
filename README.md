@@ -1,4 +1,4 @@
-# HyperHLE-Reborn
+# modelHLE
 
 <p align="center"><img src="./Picsart_26-10-20_10-43-04-335.jpg" alt="Senses" width="700"></p>
 HyperHLE-Reborn is a community-maintained fork of [HyperHLE](https://github.com/HyperHLE/HyperHLE), itself based on [touchHLE](https://github.com/touchHLE/touchHLE). The user-facing name of this project is
